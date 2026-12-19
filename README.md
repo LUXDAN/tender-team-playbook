@@ -6,6 +6,12 @@
 
 [English guide](README.en.md) · [下载 ZIP](https://github.com/LUXDAN/tender-team-playbook/archive/refs/heads/main.zip) · [单文件手册](PLAYBOOK.md) · [试跑案例](examples/demo.md)
 
+## 最简单的用法
+
+保存 [PLAYBOOK.md](https://raw.githubusercontent.com/LUXDAN/tender-team-playbook/main/PLAYBOOK.md)，连同标书和补遗一起给 AI。无需手工拆出脚本。支持上传 ZIP 的助手也可以直接用完整仓库。
+
+> 按手册做完整交付。先告诉我明早谁交什么，再把选型会画成能点的业务图。点开一个模块，要能看到对应参数、原文页和中文翻译。最后测试链接，打包给我。
+
 ## 2.0 · 一份标书，四个开会就能用的文件
 
 |打开哪个文件|能做什么|
@@ -34,7 +40,7 @@ python scripts/build.py demo ../tender-demo
 
 [生成、回填与验收](references/run.md) · [工作方法](references/workflow.md) · [Codex 安装](#在-codex-里安装)
 
-AI 负责阅读、翻译和判断，脚本负责排版、链接与交互。图片扫描件需要视觉核查。脚本本身不会调用在线翻译。仅上传单文件手册可获取文字版流程，生成交互文件需要完整仓库和可执行环境。
+AI 负责阅读、翻译和判断，脚本负责排版、链接与交互。图片扫描件需要视觉核查。脚本本身不会调用在线翻译。单文件版已内含生成程序和模板。AI 需要能读写文件并运行 Python，纯文字对话只能输出底稿。
 
 ## 先试一句话
 

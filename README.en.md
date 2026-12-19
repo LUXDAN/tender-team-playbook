@@ -13,7 +13,7 @@ python -m pip install -r requirements.txt
 python scripts/build.py demo ../tender-demo
 ~~~
 
-Open ../tender-demo/kit/desk.html. Use the dashboard to follow up with owners, team.xlsx to review assignments and compliance, reader.html to compare page images with Chinese translations, and meeting.html to explore dependencies, review options and export decisions. Keep the folder together. The interface is in Chinese. An AI assistant prepares translations and structured data. The local scripts render the kit. The standalone text guide does not include the runtime.
+Open ../tender-demo/kit/desk.html. Use the dashboard to follow up with owners, team.xlsx to review assignments and compliance, reader.html to compare page images with Chinese translations, and meeting.html to explore dependencies, review options and export decisions. Keep the folder together. The interface is in Chinese. An AI assistant prepares translations and structured data. The local scripts render the kit. The single-file guide includes the templates and scripts. Attach it with the tender documents to an assistant that can read files and run Python.
 
 ## Try it without installing anything
 
