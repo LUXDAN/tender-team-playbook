@@ -4,6 +4,17 @@
 
 [中文](README.md) · [Download ZIP](https://github.com/LUXDAN/tender-team-playbook/archive/refs/heads/main.zip) · [Try the three-round demo](examples/demo.md)
 
+## Version 2 · Run the offline demo
+
+With Python 3.10+ in the repository root, run:
+
+~~~sh
+python -m pip install -r requirements.txt
+python scripts/build.py demo ../tender-demo
+~~~
+
+Open ../tender-demo/kit/desk.html. Use the dashboard to follow up with owners, team.xlsx to review assignments and compliance, reader.html to compare page images with Chinese translations, and meeting.html to explore dependencies, review options and export decisions. Keep the folder together. The interface is in Chinese. An AI assistant prepares translations and structured data. The local scripts render the kit. The standalone text guide does not include the runtime.
+
 ## Try it without installing anything
 
 Save [PLAYBOOK.md](https://raw.githubusercontent.com/LUXDAN/tender-team-playbook/main/PLAYBOOK.md) and attach it to a file-capable AI chat. The detailed instructions are in Chinese. Ask your multilingual assistant to respond in English.

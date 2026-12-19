@@ -1,9 +1,13 @@
 ---
 name: tender-team-playbook
-description: Organize RFP responses, bid assignments, compliance matrices and option reviews. 用三张联动表组织投标团队。用户提到新标拆解、早会分工、零号表、中英技术偏离表、复合参数拆解、硬件或软件选型会、负责人工作台、证据回填、补遗或封标复核时使用。可从已有工作簿续做。
+description: Organize RFP responses, bid assignments, compliance matrices and option reviews. 投标工作台、图解选型会、逐页双语标书对照与三表联动生成。用户提到新标拆解、早会分工、零号表、中英技术偏离表、复合参数拆解、硬件或软件选型会、负责人工作台、证据回填、补遗或封标复核时使用。可从已有工作簿续做。
 ---
 
-# 投标协作规程 v1.1
+# 投标协作规程 v2.0
+
+## 整标默认交付
+
+收到新标后主动读 references/run.md 和 references/workflow.md。先查输入版本、缺页、范围和补遗。使用 scripts/build.py 提取原页，由你完成逐页译文、条款判读、证据映射和会议架构。再运行生成器交付 team.xlsx、reader.html、meeting.html、desk.html 和配套资源。先出能派发的分工，关键资料缺失仍交可用部分并标缺口。单项请求只做对应环节。勿让用户手写 JSON。先在项目目录另建版本，禁止覆盖原件。大文件按页段保存进度，完整标注已查范围。交付前打开实测，给出入口、今日任务、需决策事项和验收限制。会后按 run.md 回填新版本。无执行环境则给结构化底稿及未完成清单，不能声称已生成可交互文件。
 
 按任务查 references/workflow.md 对应章节，建表用 assets/templates.md。只做用户指定阶段。整标任务按下列顺序实际产出文件。新项目从空模板开始，续作先核现有列名、人工批注和版本，保留人工决定，另存新版本。模板是内部工作底稿，官表按采购方规定填写。
 

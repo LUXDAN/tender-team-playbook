@@ -6,6 +6,36 @@
 
 [English guide](README.en.md) · [下载 ZIP](https://github.com/LUXDAN/tender-team-playbook/archive/refs/heads/main.zip) · [单文件手册](PLAYBOOK.md) · [试跑案例](examples/demo.md)
 
+## 2.0 · 一份标书，四个开会就能用的文件
+
+|打开哪个文件|能做什么|
+|---|---|
+|team.xlsx|按人派活，逐条填技术偏离，拆开复合参数，追到原文和证明|
+|reader.html|对着原页读中文，按人和关键词找条款，点击放大并高亮已定位文字|
+|meeting.html|从图中点进方案，看上下游、原文和差距，改数量、试算净容量、保存纪要|
+|desk.html|看强制项缺口，核收件和签封，复制每个人的催办清单|
+
+**装好后，把 PDF 和补遗放进同一工作区，对 Codex 说一句话。**
+
+> $tender-team-playbook 读完这个目录的招标文件。按原文和中文逐页对照，生成分工三表、图解选型会和负责人工作台。缺少姓名先按岗位分工。标出明早开会必须决定的三件事。
+
+从 desk.html 进去最方便。开会时留在同一页切换模块。结束后导出进度 JSON，和原工作区一起交给 AI，告诉它“按纪要回填，另存新版”。换电脑请复制整个交付目录。
+
+### 不用真实标书也能试
+
+下载解压后，在项目根目录用 Python 3.10+ 运行以下两行。建议使用虚拟环境。
+
+~~~sh
+python -m pip install -r requirements.txt
+python scripts/build.py demo ../tender-demo
+~~~
+
+打开 ../tender-demo/kit/desk.html，进入选型会，点“数据归档”再点 R3，看看 80 TB 要求在原文哪一行。切换到“分区处理”查看采购数量变化。演示使用虚构的英语和法语资料。
+
+[生成、回填与验收](references/run.md) · [工作方法](references/workflow.md) · [Codex 安装](#在-codex-里安装)
+
+AI 负责阅读、翻译和判断，脚本负责排版、链接与交互。图片扫描件需要视觉核查。脚本本身不会调用在线翻译。仅上传单文件手册可获取文字版流程，生成交互文件需要完整仓库和可执行环境。
+
 ## 先试一句话
 
 在支持文件的 AI 对话中上传 [PLAYBOOK.md](https://raw.githubusercontent.com/LUXDAN/tender-team-playbook/main/PLAYBOOK.md)（打开后另存为文件），粘贴下面这段。无需安装，也无需真实标书。
