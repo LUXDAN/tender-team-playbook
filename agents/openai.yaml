@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tender Team Playbook"
+  short_description: "Turn bid requirements into tasks, evidence checks and decisions"
+  default_prompt: "Use $tender-team-playbook to prepare a bid response matrix and assign the missing evidence."
