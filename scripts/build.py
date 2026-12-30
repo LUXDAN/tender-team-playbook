@@ -95,10 +95,15 @@ def build(src,out):
             target='proof'+str(items.index(r))+f.suffix.lower()
             shutil.copyfile(f,out/target)
             r['file']=target
+    d.setdefault('version',src.stem)
     workbook(d,out)
-    template=Path(__file__).with_name('studio.html').read_text(encoding='utf8')
-    for mode in ['desk','reader','meeting']:
-        (out/(mode+'.html')).write_text(template.replace('__MODE__',mode).replace('__DATA__',json.dumps(d,ensure_ascii=False).replace('<',r'\u003c')),encoding='utf8')
+    template=(Path(__file__).resolve().parents[1]/'workbench'/'index.html').read_text(encoding='utf8')
+    token='<script id="seed" type="application/json">null</script>'
+    if template.count(token)!=1:raise ValueError('工作台模板标记异常')
+    payload=json.dumps(d,ensure_ascii=False).replace('<',r'\u003c')
+    (out/'desk.html').write_text(template.replace(token,token.replace('>null<','>'+payload+'<')),encoding='utf8')
+    for mode in ['reader','meeting']:
+        (out/(mode+'.html')).write_text('<!doctype html><meta charset="utf-8"><title>Tender Desk</title><a href="desk.html">打开投标工作台</a><script>location.replace("desk.html"+(location.hash||"#'+mode+'"))</script>',encoding='utf8')
     save(out/'project.json',d)
     print(out,len(items),'条款；未定位', [r['id'] for r in items if not r['boxes']])
 
@@ -126,7 +131,7 @@ def workbook(d,out):
                     if isinstance(v,str):cell.data_type='s'
                     if cols.split()[j-1] in ('中文页','原文页'):
                         cell.value=str(r['page'])
-                        cell.hyperlink=('translation.pdf#page='+str(r['page']) if v=='CN' else 'reader.html#'+a)
+                        cell.hyperlink=('translation.pdf#page='+str(r['page']) if v=='CN' else 'desk.html#'+a)
                     if cols.split()[j-1] in ('原件','历史原件') and g('file'):
                         cell.value=h or '查看'
                         cell.hyperlink=g('file')

@@ -1,33 +1,22 @@
-# Tender Team Playbook
+# Tender Desk · 投标工作台
 
-**标书读完了，明早开会，谁交什么？哪一条还缺证明？**
+**[打开投标工作台 ↗](https://tender-desk-luxdan.vercel.app/)**　·　[English](README.en.md)　·　[下载离线工具](https://github.com/LUXDAN/tender-team-playbook/archive/refs/heads/main.zip)
 
-把招标文件交给 AI，拿回一张能派活的分工表、一张逐条响应的技术偏离表，以及一张能查到证据的参数核查表。开选型会时，用同一批条款比较方案。补遗来了，沿着编号找出哪些决定要重做。
+收到标书，先明确谁交什么、哪些要求还缺证据。开会时点进原文和中文译文，改动配置后重查受影响的参数。印签前按纸张正反面算出哪些页要换、哪些签章要重做。
 
-[English guide](README.en.md) · [下载 ZIP](https://github.com/LUXDAN/tender-team-playbook/archive/refs/heads/main.zip) · [单文件手册](PLAYBOOK.md) · [试跑案例](examples/demo.md)
+## 从这里开始
 
-## 最简单的用法
+1. 打开上方工作台，点「试用虚构案例」，也可以直接把原件与补遗交给装好技能的 Codex。
+2. 复制这句话。团队用同一个主指令，原来的 `$tender-kickoff` 仍可使用。
 
-保存 [PLAYBOOK.md](https://raw.githubusercontent.com/LUXDAN/tender-team-playbook/main/PLAYBOOK.md)，连同标书和补遗一起给 AI。无需手工拆出脚本。支持上传 ZIP 的助手也可以直接用完整仓库。
+> $tender-team-playbook 按原件和补遗启动新标。先给我明早会用的一页纸和分工三表，再交双语读标、图解选型、证据缺口、印签与封装复核。把所有结果放在一个离线包，附可导入的项目进度。
 
-> 按手册做完整交付。先告诉我明早谁交什么，再把选型会画成能点的业务图。点开一个模块，要能看到对应参数、原文页和中文翻译。最后测试链接，打包给我。
+3. 打开交付包内的 **desk.html**。团队按人筛选，跟进收件、参数和选型。Excel 三张表在 team.xlsx。工作台网站可以导入 project.json，显示文字及会议数据。查看原图、PDF、附件和 Excel 需保留整个离线包。
+4. 在同一个页面导出进度。下次把最新 JSON、原工作区和新增材料交给 Codex。项目记录保存在浏览器或你导出的文件中，团队通过文件交接。导出的完整进度含采购原文，按内部资料保管。
 
-## 2.0 · 一份标书，四个开会就能用的文件
+没有安装技能时，用 [单文件手册](PLAYBOOK.md) 配合能读写文件并执行 Python 的助手。网页本身只处理本机数据，不会把资料上传给 AI。
 
-|打开哪个文件|能做什么|
-|---|---|
-|team.xlsx|按人派活，逐条填技术偏离，拆开复合参数，追到原文和证明|
-|reader.html|对着原页读中文，按人和关键词找条款，点击放大并高亮已定位文字|
-|meeting.html|从图中点进方案，看上下游、原文和差距，改数量、试算净容量、保存纪要|
-|desk.html|看强制项缺口，核收件和签封，复制每个人的催办清单|
-
-**装好后，把 PDF 和补遗放进同一工作区，对 Codex 说一句话。**
-
-> $tender-team-playbook 读完这个目录的招标文件。按原文和中文逐页对照，生成分工三表、图解选型会和负责人工作台。缺少姓名先按岗位分工。标出明早开会必须决定的三件事。
-
-从 desk.html 进去最方便。开会时留在同一页切换模块。结束后导出进度 JSON，和原工作区一起交给 AI，告诉它“按纪要回填，另存新版”。换电脑请复制整个交付目录。
-
-### 不用真实标书也能试
+## 离线演练
 
 下载解压后，在项目根目录用 Python 3.10+ 运行以下两行。建议使用虚拟环境。
 
@@ -36,7 +25,7 @@ python -m pip install -r requirements.txt
 python scripts/build.py demo ../tender-demo
 ~~~
 
-打开 ../tender-demo/kit/desk.html，进入选型会，点“数据归档”再点 R3，看看 80 TB 要求在原文哪一行。切换到“分区处理”查看采购数量变化。演示使用虚构的英语和法语资料。
+打开 ../tender-demo/kit/desk.html，进入图解选型会，点“数据归档”再点 R3，看看 80 TB 要求在原文哪一行。切换到“分区处理”查看采购数量变化。演示使用虚构的英语和法语资料。
 
 [生成、回填与验收](references/run.md) · [工作方法](references/workflow.md) · [Codex 安装](#在-codex-里安装)
 

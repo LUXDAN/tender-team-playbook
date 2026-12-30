@@ -1,4 +1,4 @@
 interface:
-  display_name: "Tender Team Playbook"
-  short_description: "Turn bid requirements into tasks, evidence checks and decisions"
-  default_prompt: "Use $tender-team-playbook to prepare a bid response matrix and assign the missing evidence."
+  display_name: "投标工作台 · Tender Desk"
+  short_description: "启动新标，生成三表、双语对照与选型会，追证据并复核印签"
+  default_prompt: "用 $tender-team-playbook 按原件与补遗生成一页简报、分工三表、双语读标、选型会和印签复核，交一个可续做的离线包。"

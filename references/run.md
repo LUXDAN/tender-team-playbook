@@ -23,3 +23,9 @@
 ## 验收
 
 生成后用独立清点结果对照条款数、任务数、参数数和完整页数。逐项检查责任人、证明页、条件项、撤回项和未读页。模拟改一个方案后旧结论应重开。手工审核仍由授权人负责。浏览器仅在同一入口内共享当前编辑，换入口或设备须导出导入。不得把含真实原件、进度或凭据的目录提交到公开仓库。
+
+## 统一进度与印签
+
+- 同一模板 workbench/index.html 生成离线 desk.html。reader.html、meeting.html 仅兼容旧链接。在线页导入 project.json，离线页自动载入同目录生成时的基线。项目里 pages、items、nodes、checks 和 questions 保持原结构。session 保存会中编辑。完整导出为 TenderDesk/1，studio 内含原项目和 session，可交给 reconcile.py。导出含原文、译文及内部记录，禁止公开。
+- 可在输入顶层设置 desk 对象。lot 标段、lang 语言、deadline 当地 YYYY-MM-DDTHH:mm、zone 时区、notes 未读项、stage 阶段、printed 印刷状态、files 文件索引、volumes 印签卷册。每卷含字符串 name、total、copies、signed、changed、person。页码按该卷物理页，如 3,5-7。未定页序时 volumes 留空。变更后重开六项人工检查。
+- 精简 TenderDesk/1 没有 studio 时按 ID 和原件恢复分工、证据、卷册与决定后再生成完整包。旧版 progress.json 按同版基线导入。先核项目名、版本、条款顺序、参数和模块。不要跨版套下标。Excel 是生成时的快照，回填后另存新版。

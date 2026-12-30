@@ -1,10 +1,12 @@
-# Tender Team Playbook
+# Tender Desk · [Open the workbench](https://tender-desk-luxdan.vercel.app/)
+
+Use `$tender-team-playbook` with the original documents and addenda. Open **desk.html** in the generated kit for page images, translations, assignments, option reviews and print checks. Import project.json on the web for a text-based review. Export progress before changing devices. Full exports contain source text and internal notes. Share them only through approved channels.
 
 **Walk into your next bid meeting knowing who owes what and which claims still need proof.**
 
 [中文](README.md) · [Download ZIP](https://github.com/LUXDAN/tender-team-playbook/archive/refs/heads/main.zip) · [Try the three-round demo](examples/demo.md)
 
-## Version 2 · Run the offline demo
+## Version 3 · Run the offline demo
 
 With Python 3.10+ in the repository root, run:
 
@@ -13,7 +15,7 @@ python -m pip install -r requirements.txt
 python scripts/build.py demo ../tender-demo
 ~~~
 
-Open ../tender-demo/kit/desk.html. Use the dashboard to follow up with owners, team.xlsx to review assignments and compliance, reader.html to compare page images with Chinese translations, and meeting.html to explore dependencies, review options and export decisions. Keep the folder together. The interface is in Chinese. An AI assistant prepares translations and structured data. The local scripts render the kit. The single-file guide includes the templates and scripts. Attach it with the tender documents to an assistant that can read files and run Python.
+Open ../tender-demo/kit/desk.html. Use the dashboard to follow up with owners, team.xlsx to review assignments and compliance, the bilingual reader to compare page images with Chinese translations, and the meeting tab to explore dependencies, review options and export decisions. Keep the folder together. The interface is in Chinese. An AI assistant prepares translations and structured data. The local scripts render the kit. The single-file guide includes the templates and scripts. Attach it with the tender documents to an assistant that can read files and run Python.
 
 ## Try it without installing anything
 
